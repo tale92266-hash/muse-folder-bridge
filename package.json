@@ -1,0 +1,9 @@
+{
+  "name": "muse-folder-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Live sync bridge between Sam's phone folder (Muse Folder app) and Muse",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
